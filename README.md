@@ -1,4 +1,4 @@
-# Todo Management App (Week 2 + Week 3)
+# Todo Management App 
 
 A full-stack Todo application built with React + TypeScript, NestJS, Prisma and PostgreSQL.
 It includes CRUD, DTO validation, Swagger, JWT authentication, Admin/User roles, task ownership checks and a security checklist.
